@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://mohstudio.com.ng/">
-    <img src="https://raw.githubusercontent.com/mohstudios/.github/main/assets/banner.svg" alt="Moh Studios — Good business. Better online." width="100%" />
+    <img src="https://raw.githubusercontent.com/mohstudios/.github/main/assets/banner.svg" alt="Moh Studio — Good business. Better online." width="100%" />
   </a>
 </p>
 
