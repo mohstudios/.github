@@ -29,8 +29,12 @@ We design and engineer calm, fast, high-craft websites for ambitious businesses 
 
 ---
 
-### Work With Us
+### Connect With Moh Studio
 
 - **Website:** [mohstudio.com.ng](https://mohstudio.com.ng/)
+- **Instagram:** [@mohstudio.ng](https://www.instagram.com/mohstudio.ng/)
+- **LinkedIn:** [Moh Studio](https://www.linkedin.com/company/mohstudio/)
+- **X (Twitter):** [@mohstudio_ng](https://x.com/mohstudio_ng)
+- **GitHub:** [@mohstudiong](https://github.com/mohstudiong)
 - **Location:** Abuja, Nigeria · Working remotely worldwide (NGN / USD / GBP)
-- **Start a Project:** [mohstudio.com.ng/#contact](https://mohstudio.com.ng/#contact)
+- **Start a Project:** [mohstudio.com.ng/#contact](https://mohstudio.com.ng/#contact) · `codewithmastermoh@gmail.com`
